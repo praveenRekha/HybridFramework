@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="7" failed="1" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-04T12:27:00 IST" name="Suite" finished-at="2025-09-04T12:28:14 IST" duration-ms="73628">
+    <groups>
+    </groups>
+    <test started-at="2025-09-04T12:27:00 IST" name="Test" finished-at="2025-09-04T12:28:14 IST" duration-ms="73628">
+      <class name="testCases.loginTest">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:testCases.loginTest@7dcf94f8]" started-at="2025-09-04T12:27:25 IST" name="initializeBrowser" finished-at="2025-09-04T12:27:30 IST" duration-ms="4749" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="loginWithValidCredentials()[pri:1, instance:testCases.loginTest@7dcf94f8]" started-at="2025-09-04T12:27:30 IST" name="loginWithValidCredentials" finished-at="2025-09-04T12:27:32 IST" duration-ms="2849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithValidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.loginTest@7dcf94f8]" started-at="2025-09-04T12:27:32 IST" name="tearDown" finished-at="2025-09-04T12:27:32 IST" duration-ms="105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:testCases.loginTest@7dcf94f8]" started-at="2025-09-04T12:27:50 IST" name="initializeBrowser" finished-at="2025-09-04T12:27:54 IST" duration-ms="4853" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="loginWithInvalidCredentials(java.lang.String,java.lang.String)[pri:2, instance:testCases.loginTest@7dcf94f8]" started-at="2025-09-04T12:27:54 IST" name="loginWithInvalidCredentials" data-provider="data" finished-at="2025-09-04T12:27:57 IST" duration-ms="2250" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin12345]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.loginTest@7dcf94f8]" started-at="2025-09-04T12:27:57 IST" name="tearDown" finished-at="2025-09-04T12:27:57 IST" duration-ms="96" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:testCases.loginTest@7dcf94f8]" started-at="2025-09-04T12:27:57 IST" name="initializeBrowser" finished-at="2025-09-04T12:28:02 IST" duration-ms="4807" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="loginWithInvalidCredentials(java.lang.String,java.lang.String)[pri:2, instance:testCases.loginTest@7dcf94f8]" started-at="2025-09-04T12:28:02 IST" name="loginWithInvalidCredentials" data-provider="data" finished-at="2025-09-04T12:28:04 IST" duration-ms="2246" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.loginTest@7dcf94f8]" started-at="2025-09-04T12:28:04 IST" name="tearDown" finished-at="2025-09-04T12:28:04 IST" duration-ms="126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:testCases.loginTest@7dcf94f8]" started-at="2025-09-04T12:28:04 IST" name="initializeBrowser" finished-at="2025-09-04T12:28:12 IST" duration-ms="7543" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="loginWithInvalidCredentials(java.lang.String,java.lang.String)[pri:2, instance:testCases.loginTest@7dcf94f8]" started-at="2025-09-04T12:28:12 IST" name="loginWithInvalidCredentials" data-provider="data" finished-at="2025-09-04T12:28:14 IST" duration-ms="2214" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abcd]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[xyzs]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.loginTest@7dcf94f8]" started-at="2025-09-04T12:28:14 IST" name="tearDown" finished-at="2025-09-04T12:28:14 IST" duration-ms="115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.loginTest -->
+      <class name="testCases.leaveTest">
+        <test-method is-config="true" signature="intializeBrowser(java.lang.String)[pri:0, instance:testCases.leaveTest@5e5d171f]" started-at="2025-09-04T12:27:32 IST" name="intializeBrowser" finished-at="2025-09-04T12:27:37 IST" duration-ms="4640" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intializeBrowser -->
+        <test-method signature="verifyLeave()[pri:1, instance:testCases.leaveTest@5e5d171f]" started-at="2025-09-04T12:27:37 IST" name="verifyLeave" finished-at="2025-09-04T12:27:40 IST" duration-ms="3309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLeave -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.leaveTest@5e5d171f]" started-at="2025-09-04T12:27:40 IST" name="tearDown" finished-at="2025-09-04T12:27:41 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="intializeBrowser(java.lang.String)[pri:0, instance:testCases.leaveTest@5e5d171f]" started-at="2025-09-04T12:27:41 IST" name="intializeBrowser" finished-at="2025-09-04T12:27:45 IST" duration-ms="4531" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intializeBrowser -->
+        <test-method signature="failedLeave()[pri:2, instance:testCases.leaveTest@5e5d171f]" started-at="2025-09-04T12:27:45 IST" name="failedLeave" finished-at="2025-09-04T12:27:48 IST" duration-ms="3333" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at org.testng.Assert.assertFalse(Assert.java:89)
+at testCases.leaveTest.failedLeave(leaveTest.java:44)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- failedLeave -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.leaveTest@5e5d171f]" started-at="2025-09-04T12:27:49 IST" name="tearDown" finished-at="2025-09-04T12:27:49 IST" duration-ms="113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="skipLeave()[pri:3, instance:testCases.leaveTest@5e5d171f]" started-at="2025-09-04T12:28:14 IST" name="skipLeave" finished-at="2025-09-04T12:28:14 IST" depends-on-methods="testCases.leaveTest.failedLeave" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method testCases.leaveTest.skipLeave() on instance testCases.leaveTest@5e5d171f depends on not successfully finished methods 
+[testCases.leaveTest.failedLeave() on instance testCases.leaveTest@5e5d171f]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method testCases.leaveTest.skipLeave() on instance testCases.leaveTest@5e5d171f depends on not successfully finished methods 
+[testCases.leaveTest.failedLeave() on instance testCases.leaveTest@5e5d171f]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- skipLeave -->
+      </class> <!-- testCases.leaveTest -->
+      <class name="testCases.adminTest">
+        <test-method is-config="true" signature="intializeBrowser(java.lang.String)[pri:0, instance:testCases.adminTest@544fa968]" started-at="2025-09-04T12:27:15 IST" name="intializeBrowser" finished-at="2025-09-04T12:27:21 IST" duration-ms="5384" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intializeBrowser -->
+        <test-method signature="createUser()[pri:0, instance:testCases.adminTest@544fa968]" started-at="2025-09-04T12:27:21 IST" name="createUser" finished-at="2025-09-04T12:27:25 IST" duration-ms="3854" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.adminTest@544fa968]" started-at="2025-09-04T12:27:25 IST" name="tearDown" finished-at="2025-09-04T12:27:25 IST" duration-ms="127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.adminTest -->
+      <class name="testCases.pimTest">
+        <test-method is-config="true" signature="intializeBrowser(java.lang.String)[pri:0, instance:testCases.pimTest@247bddad]" started-at="2025-09-04T12:27:01 IST" name="intializeBrowser" finished-at="2025-09-04T12:27:06 IST" duration-ms="5062" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intializeBrowser -->
+        <test-method signature="addEmployee()[pri:0, instance:testCases.pimTest@247bddad]" started-at="2025-09-04T12:27:06 IST" name="addEmployee" finished-at="2025-09-04T12:27:15 IST" duration-ms="9667" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEmployee -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.pimTest@247bddad]" started-at="2025-09-04T12:28:14 IST" name="tearDown" finished-at="2025-09-04T12:28:14 IST" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.pimTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
